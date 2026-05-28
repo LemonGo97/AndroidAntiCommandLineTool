@@ -1,0 +1,8 @@
+*.exe
+*.spec
+dist/
+build/
+.temp/
+ks.keystore
+*.bak
+apks/
